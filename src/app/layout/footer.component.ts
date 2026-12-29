@@ -27,14 +27,14 @@ import { PortfolioService } from '../core/services/portfolio.service';
     </footer>
   `,
   styles: [`
-    .site-footer { background: #0a1420; color: #e8f0f8; padding-top: 40px; margin-top: 0; }
+    .site-footer { background: #030406; color: #f5f7fa; padding-top: 40px; margin-top: 0; border-top: 1px solid #1e232e; }
     .cols { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px 40px; }
     .name { font: 700 18px 'Plus Jakarta Sans', sans-serif; margin-bottom: 4px; }
-    .muted { color: #a9bcd0; }
+    .muted { color: #9aa4b2; }
     nav { display: flex; flex-wrap: wrap; gap: 6px 20px; align-items: center; }
-    a { color: #e8f0f8; text-decoration: none; padding: 8px 0; }
-    a:hover { color: #ff9a4d; }
-    .legal { border-top: 1px solid #1f3550; margin-top: 24px; padding-block: 18px 28px; }
+    a { color: #f5f7fa; text-decoration: none; padding: 8px 0; }
+    a:hover { color: #ff9447; }
+    .legal { border-top: 1px solid #1e232e; margin-top: 24px; padding-block: 18px 28px; }
   `],
 })
 export class FooterComponent {

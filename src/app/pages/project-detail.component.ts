@@ -5,6 +5,7 @@ import { TiltCardDirective } from '../core/directives/tilt-card.directive';
 import { PortfolioService } from '../core/services/portfolio.service';
 import { SeoService } from '../core/services/seo.service';
 import { ArchitectureDiagramComponent, ArchitecturePreset } from '../shared/components/architecture-diagram.component';
+import { Mnr3dIllustrationComponent } from '../shared/components/mnr-3d-illustration.component';
 import { PageBandComponent } from '../shared/components/page-band.component';
 import { ProjectCardComponent } from '../shared/components/project-card.component';
 import { Yard3dIllustrationComponent } from '../shared/components/yard-3d-illustration.component';
@@ -19,6 +20,7 @@ import { Yard3dIllustrationComponent } from '../shared/components/yard-3d-illust
     RevealDirective,
     TiltCardDirective,
     ArchitectureDiagramComponent,
+    Mnr3dIllustrationComponent,
     Yard3dIllustrationComponent,
   ],
   template: `
@@ -35,6 +37,9 @@ import { Yard3dIllustrationComponent } from '../shared/components/yard-3d-illust
       <section class="section">
         <div class="wrap visual-stack" appReveal>
           <app-architecture-diagram [preset]="diagramPreset()" [showSelector]="false" />
+          @if (p.slug === 'container-maintenance-repair') {
+            <app-mnr-3d />
+          }
           @if (p.slug === 'yard-management') {
             <app-yard-3d mode="simulator" />
           }

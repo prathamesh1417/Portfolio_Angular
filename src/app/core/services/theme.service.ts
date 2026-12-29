@@ -36,5 +36,7 @@ export class ThemeService {
 
   private apply(theme: Theme): void {
     this.doc.documentElement.setAttribute('data-theme', theme);
+    const meta = this.doc.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+    if (meta) meta.content = theme === 'dark' ? '#050608' : '#ffffff';
   }
 }

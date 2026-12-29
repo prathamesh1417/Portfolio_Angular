@@ -3,6 +3,7 @@ import { RevealDirective } from '../core/directives/reveal.directive';
 import { PortfolioService } from '../core/services/portfolio.service';
 import { ProjectCategory } from '../models/portfolio.models';
 import { ArchitectureDiagramComponent } from '../shared/components/architecture-diagram.component';
+import { Mnr3dIllustrationComponent } from '../shared/components/mnr-3d-illustration.component';
 import { PageBandComponent } from '../shared/components/page-band.component';
 import { ProjectCardComponent } from '../shared/components/project-card.component';
 import { Yard3dIllustrationComponent } from '../shared/components/yard-3d-illustration.component';
@@ -10,7 +11,7 @@ import { Yard3dIllustrationComponent } from '../shared/components/yard-3d-illust
 @Component({
   selector: 'app-projects',
   standalone: true,
-  imports: [PageBandComponent, ProjectCardComponent, RevealDirective, Yard3dIllustrationComponent, ArchitectureDiagramComponent],
+  imports: [PageBandComponent, ProjectCardComponent, RevealDirective, Yard3dIllustrationComponent, Mnr3dIllustrationComponent, ArchitectureDiagramComponent],
   template: `
     <app-page-band heading="Projects" [crumbs]="[{ label: 'Home', path: '/' }, { label: 'Projects' }]"
       lead="Enterprise logistics systems from my current role, plus ERP work from my internship and training." />
@@ -24,6 +25,7 @@ import { Yard3dIllustrationComponent } from '../shared/components/yard-3d-illust
           </div>
           <div class="mode-switch" role="tablist" aria-label="Interactive showcase mode">
             <button type="button" role="tab" class="chip" [attr.aria-pressed]="showcase() === 'yard'" (click)="showcase.set('yard')">3D Bay · Row · Tier Simulator</button>
+            <button type="button" role="tab" class="chip" [attr.aria-pressed]="showcase() === 'mnr'" (click)="showcase.set('mnr')">3D MNR Lifecycle</button>
             <button type="button" role="tab" class="chip" [attr.aria-pressed]="showcase() === 'arch'" (click)="showcase.set('arch')">System Architecture</button>
           </div>
         </div>
@@ -31,6 +33,8 @@ import { Yard3dIllustrationComponent } from '../shared/components/yard-3d-illust
         <div class="showcase-panel">
           @if (showcase() === 'yard') {
             <app-yard-3d mode="simulator" />
+          } @else if (showcase() === 'mnr') {
+            <app-mnr-3d />
           } @else {
             <app-architecture-diagram preset="mnr" [showSelector]="true" />
           }
@@ -92,7 +96,7 @@ import { Yard3dIllustrationComponent } from '../shared/components/yard-3d-illust
 })
 export class ProjectsComponent {
   readonly d = inject(PortfolioService);
-  readonly showcase = signal<'yard' | 'arch'>('yard');
+  readonly showcase = signal<'yard' | 'mnr' | 'arch'>('yard');
   readonly query = signal('');
   readonly tech = signal('');
   readonly category = signal<ProjectCategory | null>(null);
