@@ -34,7 +34,7 @@ export const profile: Profile = {
   resumeFile: 'resume/Prathamesh_Parmar_DotNet_FullStack_Resume.pdf',
   resumeFileName: 'Prathamesh_Parmar_DotNet_FullStack_Resume.pdf',
   photo: 'profile.jpg',
-  siteUrl: 'https://your-domain.example',
+  siteUrl: 'https://prathamesh1417.github.io/Portfolio_Angular',
   contactFormEndpoint: '',
   specializations: ['C# and ASP.NET Core Web API', 'Angular and TypeScript', 'SQL Server tuning', 'Docker-based microservices'],
 };

@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://your-domain.example/</loc></url>
-  <url><loc>https://your-domain.example/about</loc></url>
-  <url><loc>https://your-domain.example/skills</loc></url>
-  <url><loc>https://your-domain.example/experience</loc></url>
-  <url><loc>https://your-domain.example/projects</loc></url>
-  <url><loc>https://your-domain.example/projects/container-maintenance-repair</loc></url>
-  <url><loc>https://your-domain.example/projects/yard-management</loc></url>
-  <url><loc>https://your-domain.example/projects/healthcare-school-erp</loc></url>
-  <url><loc>https://your-domain.example/projects/erp-capstone</loc></url>
-  <url><loc>https://your-domain.example/achievements</loc></url>
-  <url><loc>https://your-domain.example/education</loc></url>
-  <url><loc>https://your-domain.example/resume</loc></url>
-  <url><loc>https://your-domain.example/contact</loc></url>
+  <url><loc>https://prathamesh1417.github.io/Portfolio_Angular/</loc></url>
+  <url><loc>https://prathamesh1417.github.io/Portfolio_Angular/about</loc></url>
+  <url><loc>https://prathamesh1417.github.io/Portfolio_Angular/skills</loc></url>
+  <url><loc>https://prathamesh1417.github.io/Portfolio_Angular/experience</loc></url>
+  <url><loc>https://prathamesh1417.github.io/Portfolio_Angular/projects</loc></url>
+  <url><loc>https://prathamesh1417.github.io/Portfolio_Angular/projects/container-maintenance-repair</loc></url>
+  <url><loc>https://prathamesh1417.github.io/Portfolio_Angular/projects/yard-management</loc></url>
+  <url><loc>https://prathamesh1417.github.io/Portfolio_Angular/projects/healthcare-school-erp</loc></url>
+  <url><loc>https://prathamesh1417.github.io/Portfolio_Angular/projects/erp-capstone</loc></url>
+  <url><loc>https://prathamesh1417.github.io/Portfolio_Angular/achievements</loc></url>
+  <url><loc>https://prathamesh1417.github.io/Portfolio_Angular/education</loc></url>
+  <url><loc>https://prathamesh1417.github.io/Portfolio_Angular/resume</loc></url>
+  <url><loc>https://prathamesh1417.github.io/Portfolio_Angular/contact</loc></url>
 </urlset>
